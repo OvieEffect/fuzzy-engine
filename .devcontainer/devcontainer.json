@@ -1,0 +1,1 @@
+{"name": "Fuzzy-engine Dev", "image": "mcr.microsoft.com/devcontainers/javascript-node:18", "forwardPorts": [3000], "postCreateCommand": "npm install --no-save", "customizations": {"vscode": {"extensions": ["esbenp.prettier-vscode", "dbaeumer.vscode-eslint", "ms-vscode.vscode-typescript-tslint-plugin"]}}, "remoteUser": "vscode"}
